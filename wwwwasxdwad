@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El1teHub</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 0 0 20px #0f3460;
+        }
+        p {
+            font-size: 1.5rem;
+            max-width: 600px;
+            margin: 20px;
+            opacity: 0.9;
+        }
+        .btn {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            background: #0f3460;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 20px;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            background: #e94560;
+            transform: scale(1.05);
+        }
+        footer {
+            position: absolute;
+            bottom: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <h1>El1teHub</h1>
+    <p>Coming Soon — The Ultimate Roblox Experience</p>
+    <a href="https://discord.gg/yourinvite" class="btn">Join Discord</a>
+    <a href="#" class="btn">More Info</a>
+
+    <footer>Made with 🔥 by Grok | 2025</footer>
+</body>
+</html>
